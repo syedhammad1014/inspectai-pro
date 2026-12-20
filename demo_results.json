@@ -1,0 +1,20 @@
+[
+  [
+    "PASS product",
+    {
+      "result": "PASS",
+      "defect_probability": 0.0,
+      "confidence": 1.0,
+      "action": "Item approved for packaging"
+    }
+  ],
+  [
+    "DEFECT product",
+    {
+      "result": "DEFECT",
+      "defect_probability": 0.9933,
+      "confidence": 0.9933,
+      "action": "Reject item and alert quality team"
+    }
+  ]
+]
