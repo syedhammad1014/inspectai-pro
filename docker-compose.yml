@@ -1,0 +1,4 @@
+services:
+  inspectai:
+    build: .
+    ports: ["8000:8000"]
